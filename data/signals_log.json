@@ -506,10 +506,10 @@
         0.8,
         0.77852191
       ],
-      "status": "open",
-      "exit": null,
-      "result_r": null,
-      "closed_date": null,
+      "status": "TP1",
+      "exit": 0.85,
+      "result_r": 1.173,
+      "closed_date": "2026-12-04",
       "logged_at": "2026-11-15T07:39:31.310790+00:00"
     },
     {
@@ -817,6 +817,24 @@
       "result_r": null,
       "closed_date": null,
       "logged_at": "2026-11-25T09:39:46.448379+00:00"
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "BTCUSDT",
+      "direction": "SHORT",
+      "confidence": 59.6,
+      "entry": 52483.0703125,
+      "stop": 56961.20700682,
+      "tps": [
+        45000.0,
+        40774.07548254,
+        40000.0
+      ],
+      "status": "open",
+      "exit": null,
+      "result_r": null,
+      "closed_date": null,
+      "logged_at": "2026-12-04T01:50:22.426145+00:00"
     }
   ]
 }
