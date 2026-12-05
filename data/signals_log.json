@@ -488,10 +488,10 @@
         1330.72354929,
         1176.82276611
       ],
-      "status": "open",
-      "exit": null,
-      "result_r": null,
-      "closed_date": null,
+      "status": "TP1",
+      "exit": 1500.0,
+      "result_r": 1.83,
+      "closed_date": "2026-12-03",
       "logged_at": "2026-11-15T07:39:31.310747+00:00"
     },
     {
@@ -650,10 +650,10 @@
         63.41544724,
         60.0
       ],
-      "status": "open",
-      "exit": null,
-      "result_r": null,
-      "closed_date": null,
+      "status": "TP1",
+      "exit": 65.0,
+      "result_r": 1.261,
+      "closed_date": "2026-12-03",
       "logged_at": "2026-11-20T08:12:24.823833+00:00"
     },
     {
@@ -740,10 +740,10 @@
         0.055,
         0.0005088
       ],
-      "status": "open",
-      "exit": null,
-      "result_r": null,
-      "closed_date": null,
+      "status": "TP1",
+      "exit": 0.06,
+      "result_r": 0.962,
+      "closed_date": "2026-12-04",
       "logged_at": "2026-11-22T07:51:27.179615+00:00"
     },
     {
@@ -776,10 +776,10 @@
         35.41638565,
         35.0
       ],
-      "status": "open",
-      "exit": null,
-      "result_r": null,
-      "closed_date": null,
+      "status": "TP1",
+      "exit": 36.26830673,
+      "result_r": 0.994,
+      "closed_date": "2026-12-04",
       "logged_at": "2026-11-24T10:44:18.419986+00:00"
     },
     {
@@ -794,10 +794,10 @@
         450.0,
         419.21875321
       ],
-      "status": "open",
-      "exit": null,
-      "result_r": null,
-      "closed_date": null,
+      "status": "TP1",
+      "exit": 500.0,
+      "result_r": 0.942,
+      "closed_date": "2026-12-04",
       "logged_at": "2026-11-25T09:39:46.448339+00:00"
     },
     {
@@ -812,10 +812,10 @@
         75.46712887,
         75.0
       ],
-      "status": "open",
-      "exit": null,
-      "result_r": null,
-      "closed_date": null,
+      "status": "TP1",
+      "exit": 80.0,
+      "result_r": 0.999,
+      "closed_date": "2026-12-04",
       "logged_at": "2026-11-25T09:39:46.448379+00:00"
     },
     {
@@ -830,11 +830,137 @@
         40774.07548254,
         40000.0
       ],
+      "status": "TP1",
+      "exit": 45000.0,
+      "result_r": 1.671,
+      "closed_date": "2026-12-05",
+      "logged_at": "2026-12-04T01:50:22.426145+00:00"
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "DOTUSDT",
+      "direction": "SHORT",
+      "confidence": 67.4,
+      "entry": 0.50569999,
+      "stop": 0.58162092,
+      "tps": [
+        0.4,
+        0.35,
+        0.20201627
+      ],
       "status": "open",
       "exit": null,
       "result_r": null,
       "closed_date": null,
-      "logged_at": "2026-12-04T01:50:22.426145+00:00"
+      "logged_at": "2026-12-05T08:52:10.983507+00:00"
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "DOGEUSDT",
+      "direction": "SHORT",
+      "confidence": 67.3,
+      "entry": 0.04626,
+      "stop": 0.0519556,
+      "tps": [
+        0.04,
+        0.035,
+        0.03
+      ],
+      "status": "open",
+      "exit": null,
+      "result_r": null,
+      "closed_date": null,
+      "logged_at": "2026-12-05T08:52:10.983526+00:00"
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "XRPUSDT",
+      "direction": "SHORT",
+      "confidence": 63.7,
+      "entry": 0.75520003,
+      "stop": 0.84314117,
+      "tps": [
+        0.65,
+        0.6,
+        0.45749777
+      ],
+      "status": "open",
+      "exit": null,
+      "result_r": null,
+      "closed_date": null,
+      "logged_at": "2026-12-05T08:52:10.983568+00:00"
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "LINKUSDT",
+      "direction": "SHORT",
+      "confidence": 66.2,
+      "entry": 7.59399986,
+      "stop": 8.46070169,
+      "tps": [
+        6.5038342,
+        6.5,
+        6.0
+      ],
+      "status": "open",
+      "exit": null,
+      "result_r": null,
+      "closed_date": null,
+      "logged_at": "2026-12-05T08:52:10.983582+00:00"
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "AVAXUSDT",
+      "direction": "SHORT",
+      "confidence": 63.7,
+      "entry": 5.50299978,
+      "stop": 6.17984279,
+      "tps": [
+        4.5,
+        4.45788825,
+        4.0
+      ],
+      "status": "open",
+      "exit": null,
+      "result_r": null,
+      "closed_date": null,
+      "logged_at": "2026-12-05T08:52:10.983600+00:00"
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "ATOMUSDT",
+      "direction": "SHORT",
+      "confidence": 62.3,
+      "entry": 0.9788,
+      "stop": 1.10071464,
+      "tps": [
+        0.85,
+        0.8,
+        0.49114144
+      ],
+      "status": "open",
+      "exit": null,
+      "result_r": null,
+      "closed_date": null,
+      "logged_at": "2026-12-05T08:52:10.983619+00:00"
+    },
+    {
+      "date": "2026-12-05",
+      "symbol": "ADAUSDT",
+      "direction": "SHORT",
+      "confidence": 63.0,
+      "entry": 0.1226,
+      "stop": 0.13744266,
+      "tps": [
+        0.11064286,
+        0.10174325,
+        0.1
+      ],
+      "status": "open",
+      "exit": null,
+      "result_r": null,
+      "closed_date": null,
+      "logged_at": "2026-12-05T08:52:10.983634+00:00"
     }
   ]
 }
