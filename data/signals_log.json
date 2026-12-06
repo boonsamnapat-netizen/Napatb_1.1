@@ -961,6 +961,114 @@
       "result_r": null,
       "closed_date": null,
       "logged_at": "2026-12-05T08:52:10.983634+00:00"
+    },
+    {
+      "date": "2026-12-06",
+      "symbol": "SOLUSDT",
+      "direction": "SHORT",
+      "confidence": 66.1,
+      "entry": 58.95000076,
+      "stop": 66.13201605,
+      "tps": [
+        52.32828267,
+        50.0,
+        48.05058289
+      ],
+      "status": "open",
+      "exit": null,
+      "result_r": null,
+      "closed_date": null,
+      "logged_at": "2026-12-06T08:38:11.023406+00:00"
+    },
+    {
+      "date": "2026-12-06",
+      "symbol": "ETHUSDT",
+      "direction": "SHORT",
+      "confidence": 63.6,
+      "entry": 1392.09997559,
+      "stop": 1563.59849013,
+      "tps": [
+        1176.82276611,
+        1167.10998535,
+        1000.0
+      ],
+      "status": "open",
+      "exit": null,
+      "result_r": null,
+      "closed_date": null,
+      "logged_at": "2026-12-06T08:38:11.023429+00:00"
+    },
+    {
+      "date": "2026-12-06",
+      "symbol": "LTCUSDT",
+      "direction": "SHORT",
+      "confidence": 62.9,
+      "entry": 32.68899918,
+      "stop": 36.66563065,
+      "tps": [
+        27.60231686,
+        25.57310486,
+        25.0
+      ],
+      "status": "open",
+      "exit": null,
+      "result_r": null,
+      "closed_date": null,
+      "logged_at": "2026-12-06T08:38:11.023447+00:00"
+    },
+    {
+      "date": "2026-12-06",
+      "symbol": "BNBUSDT",
+      "direction": "SHORT",
+      "confidence": 61.9,
+      "entry": 437.76000977,
+      "stop": 509.13009606,
+      "tps": [
+        350.0,
+        300.0,
+        293.45249925
+      ],
+      "status": "open",
+      "exit": null,
+      "result_r": null,
+      "closed_date": null,
+      "logged_at": "2026-12-06T08:38:11.023461+00:00"
+    },
+    {
+      "date": "2026-12-06",
+      "symbol": "BTCUSDT",
+      "direction": "SHORT",
+      "confidence": 62.2,
+      "entry": 43827.51953125,
+      "stop": 51098.8251855,
+      "tps": [
+        35000.0,
+        33991.50297977,
+        30000.0
+      ],
+      "status": "open",
+      "exit": null,
+      "result_r": null,
+      "closed_date": null,
+      "logged_at": "2026-12-06T08:38:11.023476+00:00"
+    },
+    {
+      "date": "2026-12-06",
+      "symbol": "AAVEUSDT",
+      "direction": "SHORT",
+      "confidence": 56.7,
+      "entry": 78.58000183,
+      "stop": 89.72552159,
+      "tps": [
+        65.0,
+        60.0,
+        42.54665756
+      ],
+      "status": "open",
+      "exit": null,
+      "result_r": null,
+      "closed_date": null,
+      "logged_at": "2026-12-06T08:38:11.023497+00:00"
     }
   ]
 }
