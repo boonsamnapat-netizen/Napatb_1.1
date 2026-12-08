@@ -1064,10 +1064,10 @@
         60.0,
         42.54665756
       ],
-      "status": "open",
-      "exit": null,
-      "result_r": null,
-      "closed_date": null,
+      "status": "SL",
+      "exit": 89.72552159,
+      "result_r": -1.0,
+      "closed_date": "2026-12-08",
       "logged_at": "2026-12-06T08:38:11.023497+00:00"
     }
   ]
