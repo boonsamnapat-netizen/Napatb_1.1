@@ -1010,10 +1010,10 @@
         25.57310486,
         25.0
       ],
-      "status": "open",
-      "exit": null,
-      "result_r": null,
-      "closed_date": null,
+      "status": "SL",
+      "exit": 36.66563065,
+      "result_r": -1.0,
+      "closed_date": "2026-12-11",
       "logged_at": "2026-12-06T08:38:11.023447+00:00"
     },
     {
