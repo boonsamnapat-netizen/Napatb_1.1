@@ -992,10 +992,10 @@
         1167.10998535,
         1000.0
       ],
-      "status": "open",
-      "exit": null,
-      "result_r": null,
-      "closed_date": null,
+      "status": "SL",
+      "exit": 1563.59849013,
+      "result_r": -1.0,
+      "closed_date": "2026-12-19",
       "logged_at": "2026-12-06T08:38:11.023429+00:00"
     },
     {
