@@ -920,10 +920,10 @@
         4.45788825,
         4.0
       ],
-      "status": "open",
-      "exit": null,
-      "result_r": null,
-      "closed_date": null,
+      "status": "SL",
+      "exit": 6.17984279,
+      "result_r": -1.0,
+      "closed_date": "2026-12-19",
       "logged_at": "2026-12-05T08:52:10.983600+00:00"
     },
     {
