@@ -866,10 +866,10 @@
         0.035,
         0.03
       ],
-      "status": "open",
-      "exit": null,
-      "result_r": null,
-      "closed_date": null,
+      "status": "SL",
+      "exit": 0.0519556,
+      "result_r": -1.0,
+      "closed_date": "2026-12-22",
       "logged_at": "2026-12-05T08:52:10.983526+00:00"
     },
     {
