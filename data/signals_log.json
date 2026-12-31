@@ -1046,10 +1046,10 @@
         33991.50297977,
         30000.0
       ],
-      "status": "open",
-      "exit": null,
-      "result_r": null,
-      "closed_date": null,
+      "status": "SL",
+      "exit": 51098.8251855,
+      "result_r": -1.0,
+      "closed_date": "2026-12-31",
       "logged_at": "2026-12-06T08:38:11.023476+00:00"
     },
     {
